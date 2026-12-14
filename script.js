@@ -23,3 +23,23 @@ const backTop=document.getElementById('backTop');
 addEventListener('scroll',()=>backTop.classList.toggle('show',scrollY>600),{passive:true});
 backTop.addEventListener('click',()=>scrollTo({top:0,behavior:'smooth'}));
 document.getElementById('year').textContent=new Date().getFullYear();
+
+// Animated text: split headings and key paragraphs into staggered words on scroll.
+const animatedText=document.querySelectorAll('h1,h2,h3,.lead,.section-intro,.about p,.video-proof p,.brand-strip p:last-child,.card p,.project p,.reasons p,.steps span,.faq p');
+animatedText.forEach(el=>{
+  const text=el.textContent.trim(); if(!text) return;
+  el.setAttribute('aria-label',text);
+  el.innerHTML=text.split(/\s+/).map((word,i)=>`<span class="word" style="transition-delay:${Math.min(i*28,700)}ms" aria-hidden="true">${word}</span>`).join(' ');
+});
+const wordObserver=new IntersectionObserver(entries=>{
+  entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('words-visible');wordObserver.unobserve(entry.target);}});
+},{threshold:.18});
+animatedText.forEach(el=>wordObserver.observe(el));
+// Eyebrow underline follows its section into view.
+const eyebrowObserver=new IntersectionObserver(entries=>{
+  entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('words-visible');eyebrowObserver.unobserve(entry.target);}});
+},{threshold:.3});
+document.querySelectorAll('.eyebrow').forEach(el=>eyebrowObserver.observe(el));
+// Skills marquee: duplicate the chips for a seamless loop.
+const chips=document.querySelector('.chips');
+if(chips){const track=document.createElement('div');track.className='chips-track';track.innerHTML=chips.innerHTML+chips.innerHTML;chips.innerHTML='';chips.appendChild(track);}
