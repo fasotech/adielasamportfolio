@@ -34,3 +34,11 @@ footer{display:flex;justify-content:space-between;gap:20px;padding:28px clamp(20
 #backTop{position:fixed;right:22px;bottom:22px;width:48px;height:48px;border:0;border-radius:50%;background:var(--teal);color:#fff;font-size:1.3rem;box-shadow:var(--shadow);cursor:pointer;opacity:0;pointer-events:none;transition:.25s}#backTop.show{opacity:1;pointer-events:auto}
 @media(max-width:760px){.stats{grid-template-columns:repeat(2,1fr)}.enquiry-grid{grid-template-columns:1fr}.portrait{aspect-ratio:4/3}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+
+.brand small{display:block;color:var(--muted);font-size:.72rem;font-weight:750;letter-spacing:.08em;text-transform:uppercase}
+.brand-strip{display:grid;grid-template-columns:240px 1fr;gap:clamp(28px,5vw,64px);align-items:center;padding:clamp(48px,7vw,84px) clamp(20px,5vw,72px);background:#fff}.brand-strip img{width:100%;max-width:240px;aspect-ratio:1;object-fit:contain}.brand-strip p:last-child{color:var(--muted);max-width:760px}
+.footer-brand{display:flex;align-items:center;gap:10px}.footer-brand img{width:34px;height:34px;object-fit:contain}
+@media(max-width:760px){.brand-strip{grid-template-columns:1fr}.brand-strip img{max-width:180px}}
+
+.video-proof{display:grid;grid-template-columns:1fr minmax(280px,420px);gap:clamp(36px,6vw,84px);align-items:center;background:var(--wash)}.video-proof p{color:var(--muted);font-size:1.06rem}.proof-list{padding:0;list-style:none;color:#344657;font-weight:650}.proof-list li{margin:10px 0}.proof-list li:before{content:"✓";color:var(--teal);font-weight:900;margin-right:10px}.video-proof figure{margin:0}.video-proof video{display:block;width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:24px;background:var(--navy);box-shadow:var(--shadow)}.video-proof figcaption{margin-top:12px;color:var(--muted);text-align:center;font-size:.92rem}
+@media(max-width:760px){.video-proof{grid-template-columns:1fr}.video-proof figure{max-width:420px;margin:auto;width:100%}}
