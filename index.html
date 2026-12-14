@@ -9,7 +9,7 @@
 </head>
 <body>
   <header class="site-header">
-    <a class="brand" href="#top" aria-label="Adiela Sam-Ogide home"><span class="mark">AS</span><span>Adiela Sam-Ogide</span></a>
+    <a class="brand" href="#top" aria-label="Adiela Sam-Ogide home"><img class="brand-photo" src="assets/adiela-sam-ogide.jpg" alt="Adiela Sam-Ogide"><span>Adiela Sam-Ogide</span></a>
     <nav aria-label="Main navigation">
       <a href="#services">Services</a><a href="#work">Work</a><a href="#about">About</a><a href="#process">Process</a><a class="nav-cta" href="#contact">Contact</a>
     </nav>
@@ -20,17 +20,18 @@
       <div class="hero-copy">
         <p class="eyebrow">100% remote · Port Harcourt, Nigeria</p>
         <h1>Practical data, web and teaching work — done properly, from anywhere.</h1>
+        <p class="role-line">I work as a <strong id="roleRotator">data analyst</strong><span class="cursor" aria-hidden="true"></span></p>
         <p class="lead">I help schools, small businesses and busy teams clean their data, build useful websites, teach practical digital skills and turn rough research into clear documents. You deal directly with me, from first message to final delivery.</p>
         <div class="actions">
           <a class="button primary" href="#contact">Start a project</a>
           <a class="button secondary" href="assets/Adiela-Sam-Ogide-CV.pdf">Download CV</a>
         </div>
         <ul class="proof">
-          <li>Teaching since 2020</li><li>Data work since 2014</li><li>Windows 11 · stable power · reliable internet</li>
+          <li>Teaching since 2020</li><li>Data work since 2014</li><li>Windows 11 · stable power · reliable internet</li><li><span class="live-dot"></span> Port Harcourt time: <strong id="localTime">--:--</strong> WAT</li>
         </ul>
       </div>
       <aside class="hero-card" aria-label="Quick profile">
-        <div class="initials">AS</div>
+        <img class="portrait" src="assets/adiela-sam-ogide.jpg" alt="Portrait of Adiela Sam-Ogide">
         <h2>Adiela Sam-Ogide</h2>
         <p>Reservoir geologist, teacher, data analytics instructor and web developer.</p>
         <dl>
@@ -39,6 +40,13 @@
           <div><dt>Best for</dt><dd>Data, Excel, tutoring, websites, research</dd></div>
         </dl>
       </aside>
+    </section>
+
+    <section class="stats" aria-label="Experience summary">
+      <div><strong><span data-count="12">0</span>+</strong><span>Years since first data role</span></div>
+      <div><strong><span data-count="6">0</span>+</strong><span>Years teaching digital skills</span></div>
+      <div><strong><span data-count="6">0</span></strong><span>Live projects featured</span></div>
+      <div><strong>100%</strong><span>Remote delivery</span></div>
     </section>
 
     <section id="services" class="section">
@@ -59,13 +67,16 @@
     <section id="work" class="section tinted">
       <p class="eyebrow">Selected work</p>
       <h2>Websites and projects I have built or maintain.</h2>
+      <div class="filters" role="group" aria-label="Filter projects">
+        <button class="filter active" data-filter="all">All work</button><button class="filter" data-filter="education">Education</button><button class="filter" data-filter="business">Business</button><button class="filter" data-filter="geology">Geology</button>
+      </div>
       <div class="grid projects">
-        <article class="project"><p class="tag">School platform</p><h3>SpringDrill</h3><p>A school testing and results platform for computer-based tests, WAEC/JAMB practice, report cards and student records.</p><a href="https://www.springdrill.cv">Visit SpringDrill →</a></article>
-        <article class="project"><p class="tag">Business platform</p><h3>Sovira</h3><p>A Nigerian platform for search visibility, content planning and practical tools for creators and small businesses.</p><a href="https://www.sovira.com.ng">Visit Sovira →</a></article>
-        <article class="project"><p class="tag">Education</p><h3>E-net Supreme Academy</h3><p>Teaching data analytics and supporting the academy’s learning community and student hub in Port Harcourt.</p><a href="https://enetsupremeacademy.com">Visit E-net →</a></article>
-        <article class="project"><p class="tag">Client website</p><h3>Crescite Global Services</h3><p>Website and blog work for a Port Harcourt real-estate and construction company, with local search pages for buyers.</p><a href="https://crescitegsl.com">Visit Crescite →</a></article>
-        <article class="project"><p class="tag">Geology data</p><h3>Well-Log Evaluator</h3><p>A web tool for reading well logs and estimating shale volume, porosity, water saturation and net pay from real Volve field data.</p><a href="https://github.com/adielasam/well-log-evaluator">View on GitHub →</a></article>
-        <article class="project"><p class="tag">Desktop support</p><h3>Sovira PC Doctor</h3><p>A Windows support product focused on PC health checks, recovery, tracking and practical help for schools and small offices.</p><a href="https://www.sovira.com.ng/pc-doctor">View PC Doctor →</a></article>
+        <article class="project" data-category="education"><p class="tag">School platform</p><h3>SpringDrill</h3><p>A school testing and results platform for computer-based tests, WAEC/JAMB practice, report cards and student records.</p><a href="https://www.springdrill.cv">Visit SpringDrill →</a></article>
+        <article class="project" data-category="business"><p class="tag">Business platform</p><h3>Sovira</h3><p>A Nigerian platform for search visibility, content planning and practical tools for creators and small businesses.</p><a href="https://www.sovira.com.ng">Visit Sovira →</a></article>
+        <article class="project" data-category="education"><p class="tag">Education</p><h3>E-net Supreme Academy</h3><p>Teaching data analytics and supporting the academy’s learning community and student hub in Port Harcourt.</p><a href="https://enetsupremeacademy.com">Visit E-net →</a></article>
+        <article class="project" data-category="business"><p class="tag">Client website</p><h3>Crescite Global Services</h3><p>Website and blog work for a Port Harcourt real-estate and construction company, with local search pages for buyers.</p><a href="https://crescitegsl.com">Visit Crescite →</a></article>
+        <article class="project" data-category="geology"><p class="tag">Geology data</p><h3>Well-Log Evaluator</h3><p>A web tool for reading well logs and estimating shale volume, porosity, water saturation and net pay from real Volve field data.</p><a href="https://github.com/adielasam/well-log-evaluator">View on GitHub →</a></article>
+        <article class="project" data-category="business"><p class="tag">Desktop support</p><h3>Sovira PC Doctor</h3><p>A Windows support product focused on PC health checks, recovery, tracking and practical help for schools and small offices.</p><a href="https://www.sovira.com.ng/pc-doctor">View PC Doctor →</a></article>
       </div>
     </section>
 
@@ -115,6 +126,24 @@
       </ol>
     </section>
 
+    <section class="section enquiry">
+      <p class="eyebrow">Quick enquiry</p><h2>Build your message in seconds.</h2>
+      <div class="enquiry-grid">
+        <label>What do you need?<select id="serviceSelect"><option>Data cleaning or Excel work</option><option>Online tutoring</option><option>A website</option><option>Research, writing or editing</option><option>Geology or well-log data support</option><option>Video creation or editing</option><option>Virtual assistance</option></select></label>
+        <label>When do you need it?<select id="deadlineSelect"><option>This week</option><option>Within two weeks</option><option>This month</option><option>No fixed deadline yet</option></select></label>
+        <label class="wide">Short details<textarea id="detailInput" rows="4" placeholder="Example: I have a spreadsheet with duplicate customer records and need it cleaned."></textarea></label>
+      </div>
+      <div class="actions"><a id="whatsappEnquiry" class="button primary" href="https://wa.me/2348162337303" target="_blank" rel="noopener">Send on WhatsApp</a><a id="emailEnquiry" class="button secondary" href="mailto:adielasam2015@gmail.com">Send by email</a></div>
+    </section>
+
+    <section class="section faq">
+      <p class="eyebrow">Questions</p><h2>Before we start.</h2>
+      <details><summary>Do you work fully remotely?</summary><p>Yes. I work 100% remotely from Port Harcourt, Nigeria, using a Windows 11 laptop, stable power, a personal generator and reliable internet.</p></details>
+      <details><summary>Can you tutor children online?</summary><p>Yes. I teach computer skills, Excel, data basics, science and school digital technology with practical exercises and feedback for parents.</p></details>
+      <details><summary>How do we agree price and deadline?</summary><p>Send the task and any sample files. I confirm the scope, price and delivery date before work begins.</p></details>
+      <details><summary>Can you handle urgent work?</summary><p>Sometimes. Send the deadline first and I will tell you honestly whether I can deliver properly in time.</p></details>
+    </section>
+
     <section id="contact" class="contact">
       <div>
         <p class="eyebrow light">Contact</p>
@@ -129,6 +158,7 @@
       </div>
     </section>
   </main>
+  <button id="backTop" aria-label="Back to top">↑</button>
 
   <footer>
     <span>© <span id="year"></span> Adiela Sam-Ogide</span>
