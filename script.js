@@ -43,3 +43,15 @@ document.querySelectorAll('.eyebrow').forEach(el=>eyebrowObserver.observe(el));
 // Skills marquee: duplicate the chips for a seamless loop.
 const chips=document.querySelector('.chips');
 if(chips){const track=document.createElement('div');track.className='chips-track';track.innerHTML=chips.innerHTML+chips.innerHTML;chips.innerHTML='';chips.appendChild(track);}
+
+// Training gallery lightbox
+const lightbox=document.getElementById('galleryLightbox');
+if(lightbox){
+  const lbImg=lightbox.querySelector('img'),lbCap=lightbox.querySelector('p');
+  document.querySelectorAll('.gallery-item').forEach(btn=>btn.addEventListener('click',()=>{
+    const img=btn.querySelector('img');lbImg.src=img.src;lbImg.alt=img.alt;lbCap.textContent=btn.dataset.caption||'';
+    if(typeof lightbox.showModal==='function')lightbox.showModal();
+  }));
+  lightbox.querySelector('.lightbox-close').addEventListener('click',()=>lightbox.close());
+  lightbox.addEventListener('click',e=>{if(e.target===lightbox)lightbox.close();});
+}
